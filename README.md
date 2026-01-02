@@ -2,7 +2,7 @@
 
 <img src="https://github.com/andrewliew86/thailand-condo-analyzer-streamlit-app/blob/main/images/IMG_4164.jpeg" width=60% height=60%>
 
-Renting a condo is pretty common in Thailand. I was curious about prices of rentals in Bangkok while travelling there so I created a Streamlit web application for collecting and analyzing condo rental listings from [PropertyHub.in.th](https://propertyhub.in.th). This tool allows users to collect data on available condos in specific Bangkok areas, clean the data, and visualize key metrics such as rental prices, room sizes, and distributions.
+Renting a condo is pretty common in Thailand. I was curious about prices of rentals in Bangkok while travelling there so I created a Streamlit web application for collecting and analyzing condo rental listings from a local property rental website. This tool allows users to collect data on available condos in specific Bangkok areas, clean the data, and visualize key metrics such as rental prices, room sizes, and distributions.
 
 ## Features
 
